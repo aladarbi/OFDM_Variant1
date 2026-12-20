@@ -9,3 +9,5 @@
 Целевая версия — базовый MATLAB R2021b или новее, без внешних библиотек. 
 
 Используемая в проекте: MATLAB 24.2.0.2712019 (R2024b)
+
+Основные использованные функции MATLAB: rng, rand, fft, ifft, filter, reshape, norm, nnz, erfc, plot, table, writetable, print.
