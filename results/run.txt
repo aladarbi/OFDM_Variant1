@@ -1,0 +1,22 @@
+MATLAB 24.2.0.2712019 (R2024b), PCWIN64. Seed 42, bits per point 1040000
+A: noiseless BER = 0
+B: selected CP = 4
+    <strong>CP</strong>    <strong>T_us</strong>    <strong>R_Mbps</strong>    <strong>clean_errors</strong>     <strong>EVM_pct</strong>      <strong>errors20</strong>      <strong>BER20</strong>       <strong>selected</strong>
+    <strong>__</strong>    <strong>____</strong>    <strong>______</strong>    <strong>____________</strong>    <strong>__________</strong>    <strong>________</strong>    <strong>__________</strong>    <strong>________</strong>
+
+     4    3.4     30.588         1              10.201      506       0.00048654     true   
+     8    3.6     28.889         0          2.6375e-14      107       0.00010288     false  
+    16      4         26         0          2.6375e-14      107       0.00010288     false  
+    32    4.8     21.667         0          2.6375e-14      107       0.00010288     false  
+
+B: theoretical BER for sufficient CP at 20 dB = 9.2371122e-05
+C: no feasible CP at 20 dB
+    <strong>CP</strong>    <strong>T_us</strong>    <strong>R_Mbps</strong>    <strong>clean_errors</strong>     <strong>EVM_pct</strong>     <strong>errors20</strong>      <strong>BER20</strong>      <strong>selected</strong>
+    <strong>__</strong>    <strong>____</strong>    <strong>______</strong>    <strong>____________</strong>    <strong>_________</strong>    <strong>________</strong>    <strong>_________</strong>    <strong>________</strong>
+
+     4    3.4     30.588       13319           46.567     15418       0.014825     false  
+     8    3.6     28.889        3388           27.883      7138      0.0068635     false  
+    16      4         26        1057           19.444      5322      0.0051173     false  
+    32    4.8     21.667           0        2.476e-14      1663       0.001599     false  
+
+C: theoretical BER for sufficient CP at 20 dB = 0.0016786345
